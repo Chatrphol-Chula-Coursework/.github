@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Builds profile/assets/cards/*.svg.   pip install fonttools brotli && python3 tools/make_cards.py
+With --covers OUTDIR it writes just the pictures of the drawn course cards, for the course repos.
 
 A card is a 16:9 picture plus a coloured footer. The picture is either
 tools/covers/<name>.jpg or one of the drawings below. Text becomes outlines,
@@ -235,7 +236,7 @@ CARDS = {
  "2107543": ("2107543 · Y3 S2", "In progress", "#0E6B63", "Image Processing and Geospatial Analysis for Monitoring Environmental Quality", "2107543"),
  "2107542": ("2107542 · Y3 S2", "In progress", "#4C4A86", "Deep Learning and AI for Environmental Applications", "2107542"),
  "project-cooling": ("Predictive Cooling · 2110582", "ML forecast, MPC control, AI agents, Streamlit", "#1B2450", "Predictive Cooling for Data Centers", "p582"),
- "project-flowledger": ("FlowLedger · 2110582", "OCR, LLM checks, AI agents, order-to-cash", "#3E5A3F", "FlowLedger, AI order-to-cash", "p582b"),
+ "project-flowledger": ("2110582 - Bonus Score OCR - FlowLedger", "OCR, LLM checks, AI agents, order-to-cash", "#3E5A3F", "FlowLedger, AI order-to-cash", "p582b"),
  "project-turbidity": ("Lake Turbidity · 2107541", "Landsat bands, Random Forest, XGBoost, SHAP", "#7A5230", "Predicting Lake Water Turbidity from Landsat imagery", "p541"),
  "project-bangkok": ("Bangkok Sustainability · 2107540", "SQLite, pandas, PM2.5 and green space, K-Means", "#3F7A35", "Bangkok Sustainability, green space and PM2.5", "p540"),
  "project-potionmixie": ("PotionMixie · 2110215", "JavaFX game, OOP, Gradle, JUnit, TestFX", "#B8487A", "PotionMixie, a JavaFX potion-mixing game", "pmix"),
@@ -243,7 +244,7 @@ CARDS = {
    D(song, "#2A1745", "#2A1745", "#FF7EB6", "#FFD166", "#C9B6F2", "NLP PROJECT", ["SONG-THE-", "SIZR"], "Lyrics to Drama Script")),
 }
 
-def build(name, head, sub, foot, alt, pic):
+def picture(pic):
     if isinstance(pic, str):
         b = base64.b64encode((ROOT / f"tools/covers/{pic}.jpg").read_bytes()).decode()
         art = f'<image width="{W}" height="{PH}" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{b}"/>'
@@ -256,6 +257,10 @@ def build(name, head, sub, foot, alt, pic):
         art = R(0, 0, W, PH, bg) + T(34, y - size * .8 - 24, label, 26, ink if fn is not song else b, 700)
         art += "".join(T(34, y + i * lh, l, size, ink, 800) for i, l in enumerate(lines))
         art += T(34, y + (len(lines) - 1) * lh + 44, tag, 21, ink, 500) + fn(k, a, b, s)
+    return art
+
+def build(name, head, sub, foot, alt, pic):
+    art = picture(pic)
     assert width(sub, 24, 500) < 650, name
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img"><title>{escape(alt)}</title>'
            f'<clipPath id="c"><rect width="{W}" height="{H}" rx="24"/></clipPath><g clip-path="url(#c)">{R(0, 0, W, H, foot)}{art}{R(0, PH, W, H - PH, foot)}'
@@ -263,7 +268,20 @@ def build(name, head, sub, foot, alt, pic):
            + P("M700 484L724 460M704 460H724V480", "#FFFFFF", 4) + f'</g>{R(1.5, 1.5, W - 3, H - 3, "none", 23, foot, 3)}</svg>')
     (OUT / f"{name}.svg").write_text(svg)
 
+def cover(name, out):
+    """The card's picture alone, 760x428, for the top of a course repo's README."""
+    alt, pic = CARDS[name][3], CARDS[name][4]
+    (out / f"{name}.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{PH}" viewBox="0 0 {W} {PH}" role="img">'
+                                     f'<title>{escape(alt)}</title>{picture(pic)}</svg>')
+
 if __name__ == "__main__":
+    import sys
+    if sys.argv[1:2] == ["--covers"]:      # python3 tools/make_cards.py --covers OUTDIR
+        out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
+        drawn = [n for n, c in CARDS.items() if not isinstance(c[4], str) and not n.startswith("project")]
+        for n in drawn:
+            cover(n, out)
+        print(len(drawn), "covers"); sys.exit()
     OUT.mkdir(parents=True, exist_ok=True)
     for n, c in CARDS.items():
         build(n, *c)

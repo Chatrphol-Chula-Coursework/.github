@@ -12,7 +12,6 @@ Each card lists what I studied in that course, or what I built for a project. Cl
 
 <p align="center">
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_Project_PredictiveCoolingForDataCenter"><img src="assets/cards/project-cooling.svg" width="380" alt="Predictive Cooling for Data Centers" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_BonusScore_OCR"><img src="assets/cards/project-flowledger.svg" width="380" alt="FlowLedger, AI order-to-cash" /></a>
   <a href="https://github.com/Chatrphol-Chula-Coursework/2107541_MLEnvi_Project_PredictingWaterTurbidity"><img src="assets/cards/project-turbidity.svg" width="380" alt="Predicting Lake Water Turbidity from Landsat imagery" /></a>
   <a href="https://github.com/Chatrphol-Chula-Coursework/2107540_DataSciEnvi_Project_BangkokSustainability"><img src="assets/cards/project-bangkok.svg" width="380" alt="Bangkok Sustainability, green space and PM2.5" /></a>
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110215_ProgMeth_FinalProject_PotionMixie"><img src="assets/cards/project-potionmixie.svg" width="380" alt="PotionMixie, a JavaFX potion-mixing game" /></a>
@@ -70,9 +69,10 @@ Totally exhausted as hell , grade drops too much but gained many experiences
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110211_Introduction_to_Data_Structure"><img src="assets/cards/2110211.svg" width="380" alt="2110211 Introduction to Data Structure" /></a>
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110251-Digital-Computer-Logic"><img src="assets/cards/2110251.svg" width="380" alt="2110251 Digital Computer Logic" /></a>
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110263_Digital_Computer_Logic_Laboratory"><img src="assets/cards/2110263.svg" width="380" alt="2110263 Digital Computer Logic Laboratory" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_BonusScore_OCR"><img src="assets/cards/project-flowledger.svg" width="380" alt="FlowLedger, AI order-to-cash" /></a>
 </p>
 
-The coursework for 2110582 AI and Applications is the two projects at the top.
+2110582 AI and Applications: FlowLedger was the bonus score coursework; the main project, Predictive Cooling, is with the projects at the top.
 
 ### Semester II (now)
 
@@ -131,7 +131,7 @@ Also taking 2110572 Natural Language Processing and 2110576 Agentic AI for Compu
 | Y3 · S1 | 2110211 | Introduction to Data Structure | C++ STL, stacks, queues, heaps, complexity | [2110211_Introduction_to_Data_Structure](https://github.com/Chatrphol-Chula-Coursework/2110211_Introduction_to_Data_Structure) | - |
 | Y3 · S1 | 2110251 | Digital Computer Logic | Boolean algebra, K-maps, combinational logic | [2110251-Digital-Computer-Logic](https://github.com/Chatrphol-Chula-Coursework/2110251-Digital-Computer-Logic) | - |
 | Y3 · S1 | 2110263 | Digital Computer Logic Laboratory | Logic labs: ALU, flip-flops, counters, FSM | [2110263_Digital_Computer_Logic_Laboratory](https://github.com/Chatrphol-Chula-Coursework/2110263_Digital_Computer_Logic_Laboratory) | - |
-| Y3 · S1 | 2110582 | AI and Applications | ML forecasting, AI agents, OCR, LLMs | - | [Predictive Cooling](https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_Project_PredictiveCoolingForDataCenter), [FlowLedger](https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_BonusScore_OCR) |
+| Y3 · S1 | 2110582 | AI and Applications | ML forecasting, AI agents, OCR, LLMs | [2110582_AIApps_BonusScore_OCR](https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_BonusScore_OCR) | [Predictive Cooling](https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_Project_PredictiveCoolingForDataCenter) |
 
 ### Junior Year (Semester II)
 | Term | Code | Course | What I studied | Repository | Project |

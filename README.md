@@ -90,7 +90,7 @@ Totally exhausted as hell , grade drops too much but gained many experiences
   <a href="https://github.com/Chatrphol-Chula-Coursework/2107543_Image_Processing_Geospatial_Analysis_for_Monitoring_Environmental_Quality"><img src="profile/assets/cards/2107543.svg" width="380" alt="2107543 Image Processing and Geospatial Analysis for Monitoring Environmental Quality" /></a>
 </p>
 
-Also taking 2110572 Natural Language Processing and 2110576 Agentic AI for Computer Engineering. Repositories to come.
+
 
 <details>
 <summary>Full course list as a table</summary>

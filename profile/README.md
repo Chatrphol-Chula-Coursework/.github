@@ -6,58 +6,146 @@ from my first year in General Engineering (108) through Electrical Engineering (
 Labs, assignments and projects live as folders inside each course repo,
 so a course stays in one place from the first lab to the final project.
 
-## Freshmen Year 
-The most disappointed and stressful in my entire life
-| Term | Code | Course | Repository | Project |
-|------|------|--------|------------|---------|
-| Y1 · S1 | 2110101 | Computer Programming | [2110101-Computer-Programming](https://github.com/NuBFightForMyDream/2110101-Computer-Programming) | - |
-| Y1 · S2 | 2110221 | Computer Engineering Essentials | [2110221_Computer_Engineering_Essentials](https://github.com/NuBFightForMyDream/2110221_Computer_Engineering_Essentials) | - (Normally have project , Idk why this semester don't have) |
+Click any card to open its repository.
 
-## Sophomore Year (Electrical Engineering)
-Wasting too much time on department changing , no skills gained 
+## Projects
+
+<p align="center">
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_Project_PredictiveCoolingForDataCenter"><img src="assets/cards/project-cooling.svg" width="380" alt="Predictive Cooling for Data Centers" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_BonusScore_OCR"><img src="assets/cards/project-flowledger.svg" width="380" alt="FlowLedger, AI order-to-cash" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2107541_MLEnvi_Project_PredictingWaterTurbidity"><img src="assets/cards/project-turbidity.svg" width="380" alt="Predicting Lake Water Turbidity from Landsat imagery" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2107540_DataSciEnvi_Project_BangkokSustainability"><img src="assets/cards/project-bangkok.svg" width="380" alt="Bangkok Sustainability, green space and PM2.5" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110215_ProgMeth_FinalProject_PotionMixie"><img src="assets/cards/project-potionmixie.svg" width="380" alt="PotionMixie, a JavaFX potion-mixing game" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2209261_ProgNLP_Project_SONG-THE-SIZR"><img src="assets/cards/project-songthesizr.svg" width="380" alt="SONG-THE-SIZR, turns lyrics into scenes and drama scripts" /></a>
+</p>
+
+## Junior Year
+
+### Semester II (now)
+
+<p align="center">
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110327_Algorithm_Design"><img src="assets/cards/2110327.svg" width="380" alt="2110327 Algorithm Design" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110322_Database_System"><img src="assets/cards/2110322.svg" width="380" alt="2110322 Database Systems" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110363_Hardware_Systhesis_Laboratory"><img src="assets/cards/2110363.svg" width="380" alt="2110363 Hardware Synthesis Laboratory I" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110446_Data_Science_and_Data_Engineering"><img src="assets/cards/2110446.svg" width="380" alt="2110446 Data Science and Data Engineering" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110313_Operating_System"><img src="assets/cards/2110313.svg" width="380" alt="2110313 Operating System and System Programs" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110352_Computer_System_Architecture"><img src="assets/cards/2110352.svg" width="380" alt="2110352 Computer and System Architecture" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2107542_Deep_Learning_and_AI_for_Environmental_Applications"><img src="assets/cards/2107542.svg" width="380" alt="2107542 Deep Learning and AI for Environmental Applications" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2107543_Image_Processing_Geospatial_Analysis_for_Monitoring_Environmental_Quality"><img src="assets/cards/2107543.svg" width="380" alt="2107543 Image Processing and Geospatial Analysis for Monitoring Environmental Quality" /></a>
+</p>
+
+Also taking 2110572 Natural Language Processing and 2110576 Agentic AI for Computer Engineering. Repositories to come.
+
+### Semester I
+
+Totally exhausted as hell , grade drops too much but gained many experiences
+
+<p align="center">
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2107541_Machine_Learning_For_Environmental_Applications"><img src="assets/cards/2107541.svg" width="380" alt="2107541 Machine Learning for Environmental Applications" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2107540_Data_Science_for_Environments_and_Sustainability"><img src="assets/cards/2107540.svg" width="380" alt="2107540 Data Science for Environments and Sustainability" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110203_Computer_Engineering_Math_II"><img src="assets/cards/2110203.svg" width="380" alt="2110203 Computer Engineering Mathematics II" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110200-Discrete-Math-Summarizer"><img src="assets/cards/2110200.svg" width="380" alt="2110200 Discrete Structures" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110211_Introduction_to_Data_Structure"><img src="assets/cards/2110211.svg" width="380" alt="2110211 Introduction to Data Structure" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110251-Digital-Computer-Logic"><img src="assets/cards/2110251.svg" width="380" alt="2110251 Digital Computer Logic" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110263_Digital_Computer_Logic_Laboratory"><img src="assets/cards/2110263.svg" width="380" alt="2110263 Digital Computer Logic Laboratory" /></a>
+</p>
+
+The coursework for 2110582 AI and Applications is the two projects at the top.
+
+## Sophomore Year
+
+### Semester II (Computer Engineering)
+
+Too much nonsense on this semester , adapting to new environments
+
+<p align="center">
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110201_Computer_Engineering_Math_I"><img src="assets/cards/2110201.svg" width="380" alt="2110201 Computer Engineering Mathematics I" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110215_Programming_Methodology"><img src="assets/cards/2110215.svg" width="380" alt="2110215 Programming Methodology" /></a>
+</p>
+
+### Semester I (Electrical Engineering)
+
+Wasting too much time on department changing , no skills gained
+
+<p align="center">
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2102203_Probability_and_Statistics_for_Electrical_Engineering"><img src="assets/cards/2102203.svg" width="380" alt="2102203 Probability and Statistics for Electrical Engineering" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2101553_Computer_Applications_In_Transportation"><img src="assets/cards/2101553.svg" width="380" alt="2101553 Computer Applications in Transportation" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2108564_Geospatial-Data-Science-and-Analysis"><img src="assets/cards/2108564.svg" width="380" alt="2108564 Geospatial Data Science and Analysis" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2209261-Basic-Programming-NLP"><img src="assets/cards/2209261.svg" width="380" alt="2209261 Basic Programming for NLP" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2102206_Intro-Electrical-Engineering"><img src="assets/cards/2102206.svg" width="380" alt="2102206 Introduction to Electrical Engineering" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2102208_ProgEE_Grader_Problems"><img src="assets/cards/2102208.svg" width="380" alt="2102208 Programming for Electrical Engineering" /></a>
+</p>
+
+Withdrawn: 2102210 Circuit Theory, 2102204 Differential Equations and Transform.
+
+## Freshmen Year
+
+The most disappointed and stressful in my entire life
+
+<p align="center">
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110101-Computer-Programming"><img src="assets/cards/2110101.svg" width="380" alt="2110101 Computer Programming" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110221_Computer_Engineering_Essentials"><img src="assets/cards/2110221.svg" width="380" alt="2110221 Computer Engineering Essentials" /></a>
+</p>
+
+<details>
+<summary>Full course list as a table</summary>
+
+### Freshmen Year 
+
 | Term | Code | Course | Repository | Project |
 |------|------|--------|------------|---------|
-| Y2 · S1 | 2102203 | Probability and Statistics for Electrical Engineering | [2102203 Probability and Statistics for Electrical Engineering](https://github.com/Chatrphol-Chula-Coursework/2102203_Probability_and_Statistics_for_Electrical_Engineering) | - |
+| Y1 · S1 | 2110101 | Computer Programming | [2110101-Computer-Programming](https://github.com/Chatrphol-Chula-Coursework/2110101-Computer-Programming) | - |
+| Y1 · S2 | 2110221 | Computer Engineering Essentials | [2110221_Computer_Engineering_Essentials](https://github.com/Chatrphol-Chula-Coursework/2110221_Computer_Engineering_Essentials) | - (Normally have project , Idk why this semester don't have) |
+
+### Sophomore Year (Electrical Engineering)
+
+| Term | Code | Course | Repository | Project |
+|------|------|--------|------------|---------|
+| Y2 · S1 | 2102203 | Probability and Statistics for Electrical Engineering | [2102203_Probability_and_Statistics_for_Electrical_Engineering](https://github.com/Chatrphol-Chula-Coursework/2102203_Probability_and_Statistics_for_Electrical_Engineering) | - |
 | Y2 · S1 | 2102210 | Circuit Theory | Withdrawn | - |
 | Y2 · S1 | 2102204 | Differential Equations and Transform | Withdrawn | - |
-| Y2 · S1 | 2101553 | Computer Application in Transportation | [2101553 Comp App Trans](https://github.com/Chatrphol-Chula-Coursework/2101553_Computer_Applications_In_Transportation)| - |
-| Y2 · S1 | 2108564 | Geospatial Data Science and Analysis | [2108564_Geospatial-Data-Science-and-Analysis](https://github.com/NuBFightForMyDream/2108564_Geospatial-Data-Science-and-Analysis) | - |
-| Y2 · S1 | 2209261 | Basic Programming for NLP | [2209261-Basic-Programming-NLP](https://github.com/NuBFightForMyDream/2209261-Basic-Programming-NLP) | [PA4 Song-the-sizr](https://github.com/NuBFightForMyDream/2209261_ProgNLP_Project_SONG-THE-SIZR) |
-| Y2 · S1 | 2102206 | Introduction to Electrical Engineering | [2102206_Intro-Electrical-Engineering](https://github.com/NuBFightForMyDream/2102206_Intro-Electrical-Engineering) | - |
-| Y2 · S1 | 2102208 | Programming for Electrical Engineering | [2102208_ProgEE_Grader_Problems](https://github.com/NuBFightForMyDream/2102208_ProgEE_Grader_Problems) | - |
+| Y2 · S1 | 2101553 | Computer Application in Transportation | [2101553_Computer_Applications_In_Transportation](https://github.com/Chatrphol-Chula-Coursework/2101553_Computer_Applications_In_Transportation) | - |
+| Y2 · S1 | 2108564 | Geospatial Data Science and Analysis | [2108564_Geospatial-Data-Science-and-Analysis](https://github.com/Chatrphol-Chula-Coursework/2108564_Geospatial-Data-Science-and-Analysis) | - |
+| Y2 · S1 | 2209261 | Basic Programming for NLP | [2209261-Basic-Programming-NLP](https://github.com/Chatrphol-Chula-Coursework/2209261-Basic-Programming-NLP) | [SONG-THE-SIZR](https://github.com/Chatrphol-Chula-Coursework/2209261_ProgNLP_Project_SONG-THE-SIZR) |
+| Y2 · S1 | 2102206 | Introduction to Electrical Engineering | [2102206_Intro-Electrical-Engineering](https://github.com/Chatrphol-Chula-Coursework/2102206_Intro-Electrical-Engineering) | - |
+| Y2 · S1 | 2102208 | Programming for Electrical Engineering | [2102208_ProgEE_Grader_Problems](https://github.com/Chatrphol-Chula-Coursework/2102208_ProgEE_Grader_Problems) | - |
 
 
-## Sophomore Year (Computer Engineering)
-Too much nonsense on this semester , adapting to new environments
+### Sophomore Year (Computer Engineering)
+
 | Term | Code | Course | Repository | Project |
 |------|------|--------|------------|---------|
-| Y2 · S2 | 2110201 | Computer Engineering Mathematics | [2110201_Computer_Engineering_Math_I](https://github.com/NuBFightForMyDream/2110201_Computer_Engineering_Math_I) | - | 
-| Y2 · S2 | 2110215 | Programming Methodology | [2110215_Programming_Methodology](https://github.com/NuBFightForMyDream/2110215_Programming_Methodology) | [PotionMixie](https://github.com/NuBFightForMyDream/2110215_ProgMeth_FinalProject_PotionMixie) |
+| Y2 · S2 | 2110201 | Computer Engineering Mathematics | [2110201_Computer_Engineering_Math_I](https://github.com/Chatrphol-Chula-Coursework/2110201_Computer_Engineering_Math_I) | - | 
+| Y2 · S2 | 2110215 | Programming Methodology | [2110215_Programming_Methodology](https://github.com/Chatrphol-Chula-Coursework/2110215_Programming_Methodology) | [PotionMixie](https://github.com/Chatrphol-Chula-Coursework/2110215_ProgMeth_FinalProject_PotionMixie) |
 
-## Junior Year (Semester I)
-Totally exhausted as hell , grade drops too much but gained many experiences
+### Junior Year (Semester I)
+
 | Term | Code | Course | Repository | Project |
 |------|------|--------|------------|---------|
-| Y3 · S1 | 2107541 | Machine Learning for Environmental Applications | [2107541_Machine_Learning_for_Environmental_Applications](https://github.com/NuBFightForMyDream/2107541_Machine_Learning_For_Environmental_Applications) | [Predicting Water Turbidity with TSS](https://github.com/NuBFightForMyDream/2107541_MLEnvi_Project_PredictingWaterTurbidityWithTSS) | 
-| Y3 · S1 | 2107540 | Data Science for Environmental and Sustainability | [2107540 Data Science for Environmental and Sustainability](https://github.com/Chatrphol-Chula-Coursework/2107540_Data_Science_for_Environments_and_Sustainability) | [Still in progress](https://github.com/NuBFightForMyDream/2107540_DataSciEnvi_FinalProject_StillInProgress) | 
-| Y3 · S1 | 2110203 | Computer Engineering Mathematics II | [2110203_Computer_Engineering_Math_II](https://github.com/NuBFightForMyDream/2110203_Computer_Engineering_Math_II) | - |
-| Y3 · S1 | 2110200 | Discrete Structures | [2110200_Discrete Math Summarizer](https://github.com/Chatrphol-Chula-Coursework/2110200-Discrete-Math-Summarizer) | - |
-| Y3 · S1 | 2110211 | Introduction to Data Structure | [2110211_Introduction-to-Data-Structure](https://github.com/NuBFightForMyDream/2110211_Introduction-to-Data-Structure) | - |
-| Y3 · S1 | 2110251 | Digital Computer Logic | [2110251-Digital-Computer-Logic](https://github.com/NuBFightForMyDream/2110251-Digital-Computer-Logic) | - |
-| Y3 · S1 | 2110263 | Digital Computer Logic Laboratory | [2110263_Digital_Computer_Logic_Laboratory](https://github.com/NuBFightForMyDream/2110263_Digital_Computer_Logic_Laboratory) | - |
-| Y3 · S1 | 2110582 | AI and Applications | [2110582_AI_and_Its_Applications](https://github.com/NuBFightForMyDream/2110582_AI_and_Its_Applications) | - (Project already on repo) |
+| Y3 · S1 | 2107541 | Machine Learning for Environmental Applications | [2107541_Machine_Learning_For_Environmental_Applications](https://github.com/Chatrphol-Chula-Coursework/2107541_Machine_Learning_For_Environmental_Applications) | [Predicting Water Turbidity](https://github.com/Chatrphol-Chula-Coursework/2107541_MLEnvi_Project_PredictingWaterTurbidity) | 
+| Y3 · S1 | 2107540 | Data Science for Environmental and Sustainability | [2107540_Data_Science_for_Environments_and_Sustainability](https://github.com/Chatrphol-Chula-Coursework/2107540_Data_Science_for_Environments_and_Sustainability) | [Bangkok Sustainability](https://github.com/Chatrphol-Chula-Coursework/2107540_DataSciEnvi_Project_BangkokSustainability) | 
+| Y3 · S1 | 2110203 | Computer Engineering Mathematics II | [2110203_Computer_Engineering_Math_II](https://github.com/Chatrphol-Chula-Coursework/2110203_Computer_Engineering_Math_II) | - |
+| Y3 · S1 | 2110200 | Discrete Structures | [2110200-Discrete-Math-Summarizer](https://github.com/Chatrphol-Chula-Coursework/2110200-Discrete-Math-Summarizer) | - |
+| Y3 · S1 | 2110211 | Introduction to Data Structure | [2110211_Introduction_to_Data_Structure](https://github.com/Chatrphol-Chula-Coursework/2110211_Introduction_to_Data_Structure) | - |
+| Y3 · S1 | 2110251 | Digital Computer Logic | [2110251-Digital-Computer-Logic](https://github.com/Chatrphol-Chula-Coursework/2110251-Digital-Computer-Logic) | - |
+| Y3 · S1 | 2110263 | Digital Computer Logic Laboratory | [2110263_Digital_Computer_Logic_Laboratory](https://github.com/Chatrphol-Chula-Coursework/2110263_Digital_Computer_Logic_Laboratory) | - |
+| Y3 · S1 | 2110582 | AI and Applications | - | [Predictive Cooling](https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_Project_PredictiveCoolingForDataCenter), [FlowLedger](https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_BonusScore_OCR) |
 
-# Junior Year (Semester II)
+### Junior Year (Semester II)
 | Term | Code | Course | Repository | Project |
 |------|------|--------|------------|---------|
-| Y3 · S2 | 2110327 | Algorithm Design | | |
-| Y3 · S2 | 2110322 | Database Systems | | |
-| Y3 · S2 | 2110363 | Hardware Synthesis Lab | | |
-| Y3 · S2 | 2110446 | Data Science & Data Engineering | | |
+| Y3 · S2 | 2110327 | Algorithm Design | [2110327_Algorithm_Design](https://github.com/Chatrphol-Chula-Coursework/2110327_Algorithm_Design) | |
+| Y3 · S2 | 2110322 | Database Systems | [2110322_Database_System](https://github.com/Chatrphol-Chula-Coursework/2110322_Database_System) | |
+| Y3 · S2 | 2110363 | Hardware Synthesis Lab | [2110363_Hardware_Systhesis_Laboratory](https://github.com/Chatrphol-Chula-Coursework/2110363_Hardware_Systhesis_Laboratory) | |
+| Y3 · S2 | 2110446 | Data Science & Data Engineering | [2110446_Data_Science_and_Data_Engineering](https://github.com/Chatrphol-Chula-Coursework/2110446_Data_Science_and_Data_Engineering) | |
 | Y3 · S2 | 2110572 | Natural Language Processing | | |
-| Y3 · S2 | 2110313 | Operating System | | |
-| Y3 · S2 | 2110352 | Computer System Architecture | | |
+| Y3 · S2 | 2110313 | Operating System | [2110313_Operating_System](https://github.com/Chatrphol-Chula-Coursework/2110313_Operating_System) | |
+| Y3 · S2 | 2110352 | Computer System Architecture | [2110352_Computer_System_Architecture](https://github.com/Chatrphol-Chula-Coursework/2110352_Computer_System_Architecture) | |
 | Y3 · S2 | 2110576 | Agentic AI for Computer Engineering | | |
+| Y3 · S2 | 2107542 | Deep Learning and AI for Environmental Applications | [2107542_Deep_Learning_and_AI_for_Environmental_Applications](https://github.com/Chatrphol-Chula-Coursework/2107542_Deep_Learning_and_AI_for_Environmental_Applications) | |
+| Y3 · S2 | 2107543 | Image Processing and Geospatial Analysis for Monitoring Environmental Quality | [2107543_Image_Processing_Geospatial_Analysis_for_Monitoring_Environmental_Quality](https://github.com/Chatrphol-Chula-Coursework/2107543_Image_Processing_Geospatial_Analysis_for_Monitoring_Environmental_Quality) | |
+
+</details>
 
 ## Notes
 

@@ -22,22 +22,44 @@ Each card lists what I studied in that course, or what I built for a project. Cl
   <a href="https://github.com/Chatrphol-Chula-Coursework/2209261_ProgNLP_Project_SONG-THE-SIZR"><img src="profile/assets/cards/project-songthesizr.svg" width="380" alt="SONG-THE-SIZR, turns lyrics into scenes and drama scripts" /></a>
 </p>
 
-## Junior Year
+# Coursework Taken
 
-### Semester II (now)
+## Freshmen Year
+
+The most disappointed and stressful in my entire life
 
 <p align="center">
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110327_Algorithm_Design"><img src="profile/assets/cards/2110327.svg" width="380" alt="2110327 Algorithm Design" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110322_Database_System"><img src="profile/assets/cards/2110322.svg" width="380" alt="2110322 Database Systems" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110363_Hardware_Systhesis_Laboratory"><img src="profile/assets/cards/2110363.svg" width="380" alt="2110363 Hardware Synthesis Laboratory I" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110446_Data_Science_and_Data_Engineering"><img src="profile/assets/cards/2110446.svg" width="380" alt="2110446 Data Science and Data Engineering" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110313_Operating_System"><img src="profile/assets/cards/2110313.svg" width="380" alt="2110313 Operating System and System Programs" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110352_Computer_System_Architecture"><img src="profile/assets/cards/2110352.svg" width="380" alt="2110352 Computer and System Architecture" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2107542_Deep_Learning_and_AI_for_Environmental_Applications"><img src="profile/assets/cards/2107542.svg" width="380" alt="2107542 Deep Learning and AI for Environmental Applications" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2107543_Image_Processing_Geospatial_Analysis_for_Monitoring_Environmental_Quality"><img src="profile/assets/cards/2107543.svg" width="380" alt="2107543 Image Processing and Geospatial Analysis for Monitoring Environmental Quality" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110101-Computer-Programming"><img src="profile/assets/cards/2110101.svg" width="380" alt="2110101 Computer Programming" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110221_Computer_Engineering_Essentials"><img src="profile/assets/cards/2110221.svg" width="380" alt="2110221 Computer Engineering Essentials" /></a>
 </p>
 
-Also taking 2110572 Natural Language Processing and 2110576 Agentic AI for Computer Engineering. Repositories to come.
+## Sophomore Year
+
+### Semester I (Electrical Engineering)
+
+Wasting too much time on department changing , no skills gained
+
+<p align="center">
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2102203_Probability_and_Statistics_for_Electrical_Engineering"><img src="profile/assets/cards/2102203.svg" width="380" alt="2102203 Probability and Statistics for Electrical Engineering" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2101553_Computer_Applications_In_Transportation"><img src="profile/assets/cards/2101553.svg" width="380" alt="2101553 Computer Applications in Transportation" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2108564_Geospatial-Data-Science-and-Analysis"><img src="profile/assets/cards/2108564.svg" width="380" alt="2108564 Geospatial Data Science and Analysis" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2209261-Basic-Programming-NLP"><img src="profile/assets/cards/2209261.svg" width="380" alt="2209261 Basic Programming for NLP" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2102206_Intro-Electrical-Engineering"><img src="profile/assets/cards/2102206.svg" width="380" alt="2102206 Introduction to Electrical Engineering" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2102208_ProgEE_Grader_Problems"><img src="profile/assets/cards/2102208.svg" width="380" alt="2102208 Programming for Electrical Engineering" /></a>
+</p>
+
+Withdrawn: 2102210 Circuit Theory, 2102204 Differential Equations and Transform.
+
+### Semester II (Computer Engineering)
+
+Too much nonsense on this semester , adapting to new environments
+
+<p align="center">
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110201_Computer_Engineering_Math_I"><img src="profile/assets/cards/2110201.svg" width="380" alt="2110201 Computer Engineering Mathematics I" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110215_Programming_Methodology"><img src="profile/assets/cards/2110215.svg" width="380" alt="2110215 Programming Methodology" /></a>
+</p>
+
+## Junior Year
 
 ### Semester I
 
@@ -55,40 +77,20 @@ Totally exhausted as hell , grade drops too much but gained many experiences
 
 The coursework for 2110582 AI and Applications is the two projects at the top.
 
-## Sophomore Year
-
-### Semester II (Computer Engineering)
-
-Too much nonsense on this semester , adapting to new environments
+### Semester II (now)
 
 <p align="center">
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110201_Computer_Engineering_Math_I"><img src="profile/assets/cards/2110201.svg" width="380" alt="2110201 Computer Engineering Mathematics I" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110215_Programming_Methodology"><img src="profile/assets/cards/2110215.svg" width="380" alt="2110215 Programming Methodology" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110327_Algorithm_Design"><img src="profile/assets/cards/2110327.svg" width="380" alt="2110327 Algorithm Design" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110322_Database_System"><img src="profile/assets/cards/2110322.svg" width="380" alt="2110322 Database Systems" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110363_Hardware_Systhesis_Laboratory"><img src="profile/assets/cards/2110363.svg" width="380" alt="2110363 Hardware Synthesis Laboratory I" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110446_Data_Science_and_Data_Engineering"><img src="profile/assets/cards/2110446.svg" width="380" alt="2110446 Data Science and Data Engineering" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110313_Operating_System"><img src="profile/assets/cards/2110313.svg" width="380" alt="2110313 Operating System and System Programs" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2110352_Computer_System_Architecture"><img src="profile/assets/cards/2110352.svg" width="380" alt="2110352 Computer and System Architecture" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2107542_Deep_Learning_and_AI_for_Environmental_Applications"><img src="profile/assets/cards/2107542.svg" width="380" alt="2107542 Deep Learning and AI for Environmental Applications" /></a>
+  <a href="https://github.com/Chatrphol-Chula-Coursework/2107543_Image_Processing_Geospatial_Analysis_for_Monitoring_Environmental_Quality"><img src="profile/assets/cards/2107543.svg" width="380" alt="2107543 Image Processing and Geospatial Analysis for Monitoring Environmental Quality" /></a>
 </p>
 
-### Semester I (Electrical Engineering)
-
-Wasting too much time on department changing , no skills gained
-
-<p align="center">
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2102203_Probability_and_Statistics_for_Electrical_Engineering"><img src="profile/assets/cards/2102203.svg" width="380" alt="2102203 Probability and Statistics for Electrical Engineering" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2101553_Computer_Applications_In_Transportation"><img src="profile/assets/cards/2101553.svg" width="380" alt="2101553 Computer Applications in Transportation" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2108564_Geospatial-Data-Science-and-Analysis"><img src="profile/assets/cards/2108564.svg" width="380" alt="2108564 Geospatial Data Science and Analysis" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2209261-Basic-Programming-NLP"><img src="profile/assets/cards/2209261.svg" width="380" alt="2209261 Basic Programming for NLP" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2102206_Intro-Electrical-Engineering"><img src="profile/assets/cards/2102206.svg" width="380" alt="2102206 Introduction to Electrical Engineering" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2102208_ProgEE_Grader_Problems"><img src="profile/assets/cards/2102208.svg" width="380" alt="2102208 Programming for Electrical Engineering" /></a>
-</p>
-
-Withdrawn: 2102210 Circuit Theory, 2102204 Differential Equations and Transform.
-
-## Freshmen Year
-
-The most disappointed and stressful in my entire life
-
-<p align="center">
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110101-Computer-Programming"><img src="profile/assets/cards/2110101.svg" width="380" alt="2110101 Computer Programming" /></a>
-  <a href="https://github.com/Chatrphol-Chula-Coursework/2110221_Computer_Engineering_Essentials"><img src="profile/assets/cards/2110221.svg" width="380" alt="2110221 Computer Engineering Essentials" /></a>
-</p>
+Also taking 2110572 Natural Language Processing and 2110576 Agentic AI for Computer Engineering. Repositories to come.
 
 <details>
 <summary>Full course list as a table</summary>

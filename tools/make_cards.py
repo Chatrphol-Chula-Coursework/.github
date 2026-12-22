@@ -191,25 +191,6 @@ def song(k, a, b, s):
     o += T(482, 280, "SCENE 1", 20, k, 800) + R(482, 294, 60, 11, a, 5) + R(552, 294, 128, 11, "#D6CCE4", 5) + R(482, 316, 48, 11, b, 5) + R(540, 316, 104, 11, "#D6CCE4", 5) + R(482, 338, 156, 11, "#D6CCE4", 5)
     return o
 
-def sprite(name, x, y, w, h):
-    b = base64.b64encode((ROOT / f"tools/covers/potionmixie/{name}.png").read_bytes()).decode()
-    return f'<image x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,{b}"/>'
-
-def sparkle(x, y, r, c):
-    q = r * .28
-    return P(f"M{x:g} {y - r:g}Q{x + q:g} {y - q:g} {x + r:g} {y:g}Q{x + q:g} {y + q:g} {x:g} {y + r:g}Q{x - q:g} {y + q:g} {x - r:g} {y:g}Q{x - q:g} {y - q:g} {x:g} {y - r:g}Z", fill=c)
-
-def potion(k, a, b, s):
-    # A recipe from the game, drawn with its own sprites: Heart Berry + Star Dust = Starlove Charm.
-    # The sprites have a solid background, so each sits in a slot of the same colour, as in the game.
-    o = R(446, 62, 104, 104, "#FEF9FB", 22, k, 4) + sprite("HeartBerry", 456, 72, 84, 84)
-    o += R(620, 62, 104, 104, "#FEF9FB", 22, k, 4) + sprite("StarDust", 630, 72, 84, 84)
-    o += L(585, 100, 585, 128, a, 6) + L(571, 114, 599, 114, a, 6)
-    o += P("M585 182V212M573 202l12 12l12 -12", k, 5)
-    o += R(496, 224, 178, 150, "#FFFFFF", 26, k, 4) + sprite("StarLoveCharm", 516, 230, 138, 138)
-    o += R(510, 356, 150, 36, a, 18) + T(585, 380, "Starlove Charm", 17, "#FFFFFF", 800, "middle")
-    return o + sparkle(452, 214, 14, b) + sparkle(712, 206, 10, a) + sparkle(724, 318, 16, b) + sparkle(470, 312, 9, s)
-
 # file name: (code/term, footer line, footer colour, alt, cover file OR drawing spec)
 # drawing spec: (fn, background, ink, accent a, accent b, soft, label, title lines, subtitle)
 D = lambda *x: x
@@ -258,8 +239,7 @@ CARDS = {
  "project-flowledger": ("2110582 - Bonus Score OCR - FlowLedger", "OCR, LLM checks, AI agents, order-to-cash", "#3E5A3F", "FlowLedger, AI order-to-cash", "p582b"),
  "project-turbidity": ("Lake Turbidity · 2107541", "Landsat bands, Random Forest, XGBoost, SHAP", "#7A5230", "Predicting Lake Water Turbidity from Landsat imagery", "p541"),
  "project-bangkok": ("Bangkok Sustainability · 2107540", "SQLite, pandas, PM2.5 and green space, K-Means", "#3F7A35", "Bangkok Sustainability, green space and PM2.5", "p540"),
- "project-potionmixie": ("PotionMixie · 2110215", "JavaFX game, OOP, Gradle, JUnit, TestFX", "#B8487A", "PotionMixie, a JavaFX potion-mixing game",
-   D(potion, "#FFF0F6", "#5E1F45", "#D94F8E", "#F2B84B", "#F3B6D0", "JAVAFX GAME", ["POTION", "MIXIE"], "Merge · Mix · Deliver")),
+ "project-potionmixie": ("PotionMixie · 2110215", "JavaFX game, OOP, Gradle, JUnit, TestFX", "#B8487A", "PotionMixie, a JavaFX potion-mixing game", "pmix"),
  "project-songthesizr": ("SONG-THE-SIZR · 2209261", "Lyrics to scenes and drama scripts, Streamlit", "#5B2A86", "SONG-THE-SIZR, turns lyrics into scenes and drama scripts",
    D(song, "#2A1745", "#2A1745", "#FF7EB6", "#FFD166", "#C9B6F2", "NLP PROJECT", ["SONG-THE-", "SIZR"], "Lyrics to Drama Script")),
 }

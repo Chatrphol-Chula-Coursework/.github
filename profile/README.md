@@ -117,7 +117,7 @@ Also taking 2110572 Natural Language Processing and 2110576 Agentic AI for Compu
 
 | Term | Code | Course | What I studied | Repository | Project |
 |------|------|--------|----------------|------------|---------|
-| Y2 · S2 | 2110201 | Computer Engineering Mathematics | Linear algebra for quantum computing | [2110201_Computer_Engineering_Math_I](https://github.com/Chatrphol-Chula-Coursework/2110201_Computer_Engineering_Math_I) | - | 
+| Y2 · S2 | 2110201 | Computer Engineering Mathematics | Vectors, matrices, linear maps, eigenvalues | [2110201_Computer_Engineering_Math_I](https://github.com/Chatrphol-Chula-Coursework/2110201_Computer_Engineering_Math_I) | - | 
 | Y2 · S2 | 2110215 | Programming Methodology | Java OOP, inheritance, JavaFX, threads | [2110215_Programming_Methodology](https://github.com/Chatrphol-Chula-Coursework/2110215_Programming_Methodology) | [PotionMixie](https://github.com/Chatrphol-Chula-Coursework/2110215_ProgMeth_FinalProject_PotionMixie) |
 
 ### Junior Year (Semester I)

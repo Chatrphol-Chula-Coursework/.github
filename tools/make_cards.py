@@ -124,15 +124,23 @@ def matrix(k, a, b, s):
     o += P("M466 74H448V332H466M710 74H728V332H710", k, 7)
     return o + "".join(T(494 + i * 46, 117 + i * 46, "1", 22, "#fff", 800, "middle") for i in range(5)) + T(588, 374, "np.array", 24, k, 800, "middle")
 
-def quantum(k, a, b, s):
-    o = "".join(T(450, 126 + i * 90, "q" + str(i), 22, k, 800, "middle") + L(474, 118 + i * 90, 730, 118 + i * 90, k, 4) for i in range(3))
-    g = lambda x, y, t, c: R(x - 24, y - 24, 48, 48, c, 9) + T(x, y + 10, t, 27, "#fff", 800, "middle")
-    o += g(514, 118, "H", a) + g(514, 298, "X", b)
-    for x, y1, y2 in ((582, 118, 208), (634, 208, 298)):
-        o += L(x, y1, x, y2, k, 4) + C(x, y1, 9, k) + C(x, y2, 18, s, k, 4) + L(x - 18, y2, x + 18, y2, k, 4) + L(x, y2 - 18, x, y2 + 18, k, 4)
-    for y in (118, 208, 298):
-        o += R(674, y - 24, 52, 48, "#fff", 9, k, 4) + P(f"M686 {y + 10}A14 14 0 0 1 714 {y + 10}M700 {y + 10}L711 {y - 10}", k, 3)
-    return o
+def linalg(k, a, b, s):
+    # The grid under A = [[2, 1], [1, 2]]: basis vectors, the unit square's image and the eigenvector line (eigenvalue 3).
+    ox, oy, u = 486, 318, 38
+    m = lambda x, y: (ox + u * (2 * x + y), oy - u * (x + 2 * y))
+    seg = lambda p, q, c, w, ex="": P("M%g %gL%g %g" % (*m(*p), *m(*q)), c, w, ex=ex)
+    o = R(440, 58, 286, 300, "#fff", 20) + '<clipPath id="la"><rect x="440" y="58" width="286" height="300" rx="20"/></clipPath><g clip-path="url(#la)">'
+    o += "".join(L(ox + i * u, 40, ox + i * u, 380, "#E6E8F6", 2) + L(430, oy - i * u, 740, oy - i * u, "#E6E8F6", 2) for i in range(-2, 9))
+    o += "".join(seg((i, -5), (i, 6), a, 2, 'stroke-opacity=".28"') + seg((-5, i), (6, i), a, 2, 'stroke-opacity=".28"') for i in range(-5, 6))
+    o += seg((-3, -3), (4, 4), k, 3, 'stroke-dasharray="3 10"') + "</g>" + R(440, 58, 286, 300, "none", 20, k, 4)
+    o += P("M%g %gL%g %gL%g %gL%g %gZ" % (*m(0, 0), *m(1, 0), *m(1, 1), *m(0, 1)), fill=s)
+    def arrow(x, y, c):
+        x0, y0 = m(0, 0); x1, y1 = m(x, y); t = math.atan2(y1 - y0, x1 - x0)
+        h = lambda d: (x1 - 17 * math.cos(t + d), y1 - 17 * math.sin(t + d))
+        return L(x0, y0, x1 - 8 * math.cos(t), y1 - 8 * math.sin(t), c, 6) + P("M%g %gL%g %gL%g %gZ" % (*h(.45), x1, y1, *h(-.45)), c, 3, c)
+    o += arrow(1, 0, a) + arrow(0, 1, b) + C(*m(0, 0), 7, k)
+    o += R(616, 300, 118, 86, k, 16) + P("M640 316H632V370H640M710 316H718V370H710", "#fff", 4)
+    return o + "".join(T(660 + j * 30, 338 + i * 28, str(v), 23, "#fff", 800, "middle") for i, row in enumerate(((2, 1), (1, 2))) for j, v in enumerate(row))
 
 def uml(k, a, b, s):
     def box(x, y, t, c, w=128):
@@ -211,8 +219,8 @@ CARDS = {
    D(simulink, "#EFF5FB", "#173A5A", "#FF8A3D", "#5EB6E8", "#CFE3F3", "2102206", ["INTRODUCTION", "TO ELECTRICAL", "ENGINEERING"], "MATLAB · Simulink")),
  "2102208": ("2102208 · Y2 S1", "NumPy matrices, recursion, UTF-8 and LZW", "#5A3E9B", "Programming for Electrical Engineering",
    D(matrix, "#F4F0FC", "#33235E", "#6C4BC1", "#A48BE0", "#D9CDF4", "2102208", ["PROGRAMMING", "FOR ELECTRICAL", "ENGINEERING"], "NumPy · Matrices · Recursion")),
- "2110201": ("2110201 · Y2 S2", "Linear algebra for quantum computing", "#28348C", "Computer Engineering Mathematics I",
-   D(quantum, "#EEF0FD", "#1E2660", "#4B5BD7", "#C04CB0", "#D3D8F8", "2110201", ["COMPUTER", "ENGINEERING", "MATH I"], "Qubits · Gates · Circuits")),
+ "2110201": ("2110201 · Y2 S2", "Vectors, matrices, linear maps, eigenvalues", "#28348C", "Computer Engineering Mathematics I",
+   D(linalg, "#EEF0FD", "#1E2660", "#4B5BD7", "#C04CB0", "#D3D8F8", "2110201", ["COMPUTER", "ENGINEERING", "MATH I"], "Linear Algebra · Matrices · Eigen")),
  "2110215": ("2110215 · Y2 S2", "Java OOP, inheritance, JavaFX, threads", "#B0452C", "Programming Methodology",
    D(uml, "#FFF4EE", "#3F2A4F", "#F4A259", "#F28FA0", "#A9C8EE", "2110215", ["PROGRAMMING", "METHODOLOGY"], "Java · OOP · JavaFX")),
  "2110203": ("2110203 · Y3 S1", "Signals, Fourier, optimization, A/B testing", "#7A2E8E", "Computer Engineering Mathematics II",

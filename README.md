@@ -1,17 +1,12 @@
-# .github
-Representing all my coursework I've registered since I've studied Chulalongkorn University
 
 # 📚 Chula Coursework
 
 Computer Engineering coursework at **Chulalongkorn University** — one repository per course,
 from my first year in General Engineering (108) through Electrical Engineering (EE108) then transferred to Computer Engineering (CP52).
 
-Labs, assignments and projects live as folders inside each course repo,
-so a course stays in one place from the first lab to the final project.
-
 Each card lists what I studied in that course, or what I built for a project. Click a card to open its repository.
 
-## Projects
+## 🖥️ Coursework Projects
 
 <p align="center">
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110582_AIApps_Project_PredictiveCoolingForDataCenter"><img src="profile/assets/cards/project-cooling.svg" width="380" alt="Predictive Cooling for Data Centers" /></a>
@@ -21,22 +16,24 @@ Each card lists what I studied in that course, or what I built for a project. Cl
   <a href="https://github.com/Chatrphol-Chula-Coursework/2209261_ProgNLP_Project_SONG-THE-SIZR"><img src="profile/assets/cards/project-songthesizr.svg" width="380" alt="SONG-THE-SIZR, turns lyrics into scenes and drama scripts" /></a>
 </p>
 
-# Coursework Taken
+# 🧑🏼‍💻 Coursework Taken
 
-## Freshmen Year
+## Freshmen Year (Academic Year 2024)
 
 The most disappointed and stressful in my entire life
+GPA : 2.77 (Excluding Computer-Engineering Courseworks) , Cum.GPAX 2.88
 
 <p align="center">
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110101-Computer-Programming"><img src="profile/assets/cards/2110101.svg" width="380" alt="2110101 Computer Programming" /></a>
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110221_Computer_Engineering_Essentials"><img src="profile/assets/cards/2110221.svg" width="380" alt="2110221 Computer Engineering Essentials" /></a>
 </p>
 
-## Sophomore Year
+## Sophomore Year (Academic Year 2025)
 
-### Semester I (Electrical Engineering)
+### Semester I (Electrical Engineering) (Academic Year 2025 Semester 1)
 
 Wasting too much time on department changing , no skills gained
+GPA : 3.30 (Including Free Elective) , Cum.GPAX. 2.88 -> 3.00
 
 <p align="center">
   <a href="https://github.com/Chatrphol-Chula-Coursework/2102203_Probability_and_Statistics_for_Electrical_Engineering"><img src="profile/assets/cards/2102203.svg" width="380" alt="2102203 Probability and Statistics for Electrical Engineering" /></a>
@@ -49,9 +46,10 @@ Wasting too much time on department changing , no skills gained
 
 Withdrawn: 2102210 Circuit Theory, 2102204 Differential Equations and Transform.
 
-### Semester II (Computer Engineering)
+### Semester II (Computer Engineering) (Academic Year 2025 Semester 2)
 
 Too much nonsense on this semester , adapting to new environments
+GPA : 2.83 , Cum.GPAX. 3.00 -> 2.96
 
 <p align="center">
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110201_Computer_Engineering_Math_I"><img src="profile/assets/cards/2110201.svg" width="380" alt="2110201 Computer Engineering Mathematics I" /></a>
@@ -60,9 +58,10 @@ Too much nonsense on this semester , adapting to new environments
 
 ## Junior Year
 
-### Semester I
+### Semester I (Academic Year 2026 Semester 1)
 
 Totally exhausted as hell , grade drops too much but gained many experiences
+GPA : 1.XX , Expected Cum.GPAX. 2.96 -> 2.58
 
 <p align="center">
   <a href="https://github.com/Chatrphol-Chula-Coursework/2107541_Machine_Learning_For_Environmental_Applications"><img src="profile/assets/cards/2107541.svg" width="380" alt="2107541 Machine Learning for Environmental Applications" /></a>
@@ -77,7 +76,9 @@ Totally exhausted as hell , grade drops too much but gained many experiences
 
 2110582 AI and Applications: FlowLedger was the bonus score coursework; the main project, Predictive Cooling, is with the projects at the top.
 
-### Semester II (now)
+### Semester II (Academic Year 2026 Semester 2)
+
+GPA : X.XX , Expected Cum.GPAX. 2.58 -> 2.XX
 
 <p align="center">
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110327_Algorithm_Design"><img src="profile/assets/cards/2110327.svg" width="380" alt="2110327 Algorithm Design" /></a>
@@ -90,9 +91,7 @@ Totally exhausted as hell , grade drops too much but gained many experiences
   <a href="https://github.com/Chatrphol-Chula-Coursework/2107543_Image_Processing_Geospatial_Analysis_for_Monitoring_Environmental_Quality"><img src="profile/assets/cards/2107543.svg" width="380" alt="2107543 Image Processing and Geospatial Analysis for Monitoring Environmental Quality" /></a>
 </p>
 
-
-
-<details>
+<details open>
 <summary>Full course list as a table</summary>
 
 ### Freshmen Year 

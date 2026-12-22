@@ -14,7 +14,8 @@ Each card lists what I studied in that course, or what I built for a project. Cl
   <a href="https://github.com/Chatrphol-Chula-Coursework/2107540_DataSciEnvi_Project_BangkokSustainability"><img src="profile/assets/cards/project-bangkok.svg" width="380" alt="Bangkok Sustainability, green space and PM2.5" /></a>
   <a href="https://github.com/Chatrphol-Chula-Coursework/2110215_ProgMeth_FinalProject_PotionMixie"><img src="profile/assets/cards/project-potionmixie.svg" width="380" alt="PotionMixie, a JavaFX potion-mixing game" /></a>
   <a href="https://github.com/Chatrphol-Chula-Coursework/2209261_ProgNLP_Project_SONG-THE-SIZR"><img src="profile/assets/cards/project-songthesizr.svg" width="380" alt="SONG-THE-SIZR, turns lyrics into scenes and drama scripts" /></a>
-</p>
+</p>  
+
 
 # 🧑🏼‍💻 Coursework Taken
 
